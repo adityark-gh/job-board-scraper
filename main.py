@@ -32,7 +32,7 @@ MIN_SALARY = int(os.getenv("MIN_SALARY", "180000"))
 MAX_SALARY = int(os.getenv("MAX_SALARY", "220000"))
 
 # Email (SendGrid)
-SENDGRID_API_KEY = os.getenv("SENDGRID_API_KEY", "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")
+SENDGRID_API_KEY = os.getenv("SENDGRID_API_KEY", "")
 TO_EMAIL = os.getenv("TO_EMAIL", "aditya.ramakrish@gmail.com")
 FROM_EMAIL = os.getenv("FROM_EMAIL", "aditya1793@yahoo.co.in")
 EMAIL_SUBJECT = os.getenv(
