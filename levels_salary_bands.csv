@@ -1,0 +1,5 @@
+"company,level,location,salary_low,salary_high"
+"stripe,senior,Seattle,180000,220000"
+"stripe,staff,Seattle,200000,260000"
+"databricks,senior,Seattle,185000,230000"
+"databricks,staff,Seattle,210000,270000"
